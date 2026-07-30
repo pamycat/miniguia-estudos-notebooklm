@@ -260,7 +260,7 @@ Estabeleça as 5 Conversas Críticas para garantir que você e seu chefe estejam
 - **Shallow Work (Trabalho Raso):** Tarefas administrativas e logísticas que não exigem esforço cognitivo intenso e que frequentemente ocorrem em meio a distrações.
 - **Platô do Potencial Latente:** O período em que o esforço é investido em novos hábitos sem resultados visíveis imediatos; o sucesso ocorre após romper esse limiar de armazenamento de energia.
   
-  ## 4. Motivação e Maestria
+## 4. Motivação e Maestria
 - **Autonomia, Maestria e Propósito:** O trio de necessidades psicológicas que impulsionam a motivação intrínseca (Motivação 3.0). A Autonomia é o desejo de dirigir a própria vida; a Maestria é o impulso de melhorar; e o Propósito é o desejo de servir a algo maior.
 - **Prática Deliberada:** Tipo de prática focada na superação de fraquezas específicas, exigindo atenção total e feedback imediato, essencial para alcançar a excelência.
 - **Estado de Fluxo (Flow):** Estado mental de imersão total em uma tarefa, onde o desafio é perfeitamente equilibrado com a habilidade do indivíduo.
@@ -274,25 +274,29 @@ Para apoiar futuras revisões e garantir a continuidade dos conceitos de alta pe
 Estes prompts ajudam a organizar os marcos temporais e o diagnóstico da empresa.
 
  ```text
-Com base no modelo de Michael Watkins, estruture um plano de ação para meus primeiros 90 dias no cargo de [Inserir Cargo],
- dividindo as metas em fases de 'Aprender', 'Contribuir' e 'Liderar'
+Com base no modelo de Michael Watkins, estruture um plano de ação para meus primeiros 90 dias
+no cargo de [Inserir Cargo], dividindo as metas em fases de 'Aprender',
+'Contribuir' e 'Liderar'
 ```
 
  ```text
-Analise a situação da minha área atual de acordo com o framework STARS: ela se comporta mais como uma Start-up, Turnaround,
- Crescimento Acelerado, Realinhamento ou Manutenção do Sucesso? Explique as prioridades para este cenário
+Analise a situação da minha área atual de acordo com o framework STARS: ela se comporta mais
+como uma Start-up, Turnaround, Crescimento Acelerado, Realinhamento ou Manutenção do Sucesso?
+ Explique as prioridades para este cenário
 ```
 
  ```text
 Crie um checklist para minha primeira semana de trabalho usando os 6 Cs do Onboarding
- (Conformidade, Clarificação, Confiança, Conexão, Cultura e Checkback) para garantir que não esqueci nenhum pilar fundamental
+ (Conformidade, Clarificação, Confiança, Conexão, Cultura e Checkback)
+para garantir que não esqueci nenhum pilar fundamental
 ```
 
 ## 2. Pilar de Mentalidade e Resiliência (Dweck & Duckworth)
 Use estes comandos para ajustar sua atitude psicológica diante de desafios.
  ```text
 Estou enfrentando o seguinte desafio: [Descrever dificuldade].
-Como posso reformular meu monólogo interno de um 'Mindset Fixo' para um 'Mindset de Crescimento' de acordo com Carol Dweck?
+Como posso reformular meu monólogo interno de um 'Mindset Fixo'
+para um 'Mindset de Crescimento' de acordo com Carol Dweck?
 ```
  ```text
 Avalie minha abordagem para metas de longo prazo usando a escala de Garra (Grit).
@@ -308,15 +312,18 @@ O que ela costuma sussurrar e como posso educá-la?
 Focado em produtividade diária e proteção do seu tempo cognitivo.
  ```text
 Quero implementar o hábito de [Inserir novo hábito].
-Sugira uma fórmula de 'Empilhamento de Hábitos' vinculando-o a algo que já faço na minha rotina de trabalho atual
+Sugira uma fórmula de 'Empilhamento de Hábitos' vinculando-o a algo
+que já faço na minha rotina de trabalho atual
 ```
  ```text
-Analise minha agenda semanal e identifique oportunidades para blocos de Deep Work (Trabalho Profundo).
+Analise minha agenda semanal e identifique oportunidades para
+blocos de Deep Work (Trabalho Profundo).
 Como posso eliminar o 'Trabalho Raso' e proteger meu foco de distrações digitais?
 ```
  ```text
 Estou procrastinando na tarefa [Inserir tarefa].
-Como posso reduzir essa atividade para uma versão de 2 minutos para vencer a resistência inicial e começar a agir?
+Como posso reduzir essa atividade para uma versão de 2 minutos
+ para vencer a resistência inicial e começar a agir?
 ```
 
 ## 4. Pilar de Gestão de Carreira e Motivação (Pink & Ericsson)
@@ -326,7 +333,8 @@ Avalie meu nível atual de Autonomia, Maestria e Propósito neste estágio.
  O que posso ajustar em minhas tarefas diárias para aumentar minha motivação intrínseca?
 ```
  ```text
-Para me tornar um expert na habilidade de [Inserir habilidade], como estruturar uma sessão de 'Prática Deliberada'
+Para me tornar um expert na habilidade de [Inserir habilidade],
+como estruturar uma sessão de 'Prática Deliberada'
  que inclua metas de estiramento (stretch goals) e feedback imediato?
 ```
  ```text
